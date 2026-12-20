@@ -1,0 +1,12 @@
+{
+  "name": "rental-agency",
+  "version": "1.0.0",
+  "description": "Веб-орієнтована система роботи агентства з питань оренди житла",
+  "scripts": {
+    "setup": "npm install --prefix server && npm install --prefix client",
+    "build": "npm run build --prefix client",
+    "start": "node server/index.js",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "npm run dev --prefix client"
+  }
+}
